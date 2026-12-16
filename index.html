@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ascend AP — Practice, tests, and progress</title>
+  <meta name="description" content="Free AP practice questions, timed practice tests, exam-date countdowns, and a progress chart for AP science and math courses.">
+  <meta name="theme-color" content="#040914">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to main content</a>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#/" aria-label="Ascend AP home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="32" height="32"><rect width="40" height="40" rx="11" fill="#0b2238"/><path d="M20 7 31.5 32h-5.6L20 17.2 14.1 32H8.5L20 7Z" fill="#38bdf8"/><circle cx="20" cy="28" r="2.7" fill="#e0f7ff"/></svg>
+          </span>
+          <span class="brand-text">Ascend<span>AP</span></span>
+        </a>
+        <p>Free practice, practice tests, and progress tracking — organized to lock in.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Start here</h3>
+        <a href="#/courses">All courses</a>
+        <a href="#/practice">Practice room</a>
+        <a href="#/progress">My progress</a>
+        <a href="#/exams">Exam dates</a>
+      </div>
+      <div class="footer-col">
+        <h3>Courses</h3>
+        <a href="#/course/ap-biology">AP Biology</a>
+        <a href="#/course/ap-chemistry">AP Chemistry</a>
+        <a href="#/course/ap-calculus-ab">AP Calculus AB</a>
+        <a href="#/course/ap-statistics">AP Statistics</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Not affiliated with or endorsed by the College Board. AP is a trademark of the College Board.</p>
+      <p>Built for students. No ads, no paywall.</p>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="data/courses.js"></script>
+  <script src="data/questions-bio-chem.js"></script>
+  <script src="data/questions-env-phys1.js"></script>
+  <script src="data/questions-phys2-mech.js"></script>
+  <script src="data/questions-em-calcab.js"></script>
+  <script src="data/questions-calcbc-precalc.js"></script>
+  <script src="data/questions-stats.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/views-quiz.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
